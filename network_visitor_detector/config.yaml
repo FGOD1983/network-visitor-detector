@@ -1,0 +1,41 @@
+name: Network Visitor Detector
+slug: network_visitor_detector
+description: Detect, classify and monitor network devices in Home Assistant.
+version: "0.7.9"
+url: https://github.com/FGOD1983/network-visitor-detector
+icon: icon.png
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:lan
+panel_title: Network Visitor Detector 
+homeassistant_api: true
+services:
+  - "mqtt:want"
+map:
+  - type: homeassistant_config
+    read_only: true
+  - type: data
+    read_only: false
+options:
+  mqtt_enabled: false
+  mqtt_host: core-mosquitto
+  mqtt_port: 1883
+  mqtt_username: ""
+  mqtt_password: ""
+  away_delay: 5
+  notify_services: []
+schema:
+  mqtt_enabled: bool
+  mqtt_host: str
+  mqtt_port: port
+  mqtt_username: str
+  mqtt_password: password
+  away_delay: int(0,120)
+  notify_services:
+    - str

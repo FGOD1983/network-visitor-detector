@@ -1,0 +1,9 @@
+DOMAIN = "network_visitor_detector"
+VERSION = "0.7.9"
+CATEGORIES = ("permanent", "visitor", "ignored", "unknown")
+DEFAULT_AWAY_DELAY = 5
+STARTUP_GRACE = 120
+BASELINE = 2
+MAX_SINGLE_NOTIFICATIONS = 5
+EVENT_NEW_DEVICE = "network_visitor_detector_new_device"
+ACTION_PREFIX = "NVD"
