@@ -1,5 +1,5 @@
 DOMAIN = "network_visitor_detector"
-VERSION = "0.7.9"
+VERSION = "0.7.10"
 CATEGORIES = ("permanent", "visitor", "ignored", "unknown")
 DEFAULT_AWAY_DELAY = 5
 STARTUP_GRACE = 120
